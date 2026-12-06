@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "riptide-cooldown",
+  "version": "${version}",
+  "name": "Riptide Cooldown",
+  "description": "Puts the trident on a 30 second cooldown after a Riptide launch.",
+  "environment": "server",
+  "entrypoints": { "main": ["com.example.riptidecooldown.RiptideCooldown"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
